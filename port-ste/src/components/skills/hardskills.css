@@ -1,0 +1,131 @@
+/* .hardskills-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.hardskills-img {
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%; 
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.skill-icon {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+}
+
+.hardskills-container span {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+} */
+
+
+
+
+
+
+
+/* 
+.hardskills-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 120px;
+}
+
+.hardskills-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; 
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.hardskills-img:hover {
+    transform: scale(1.1);
+    border-color: #faec9b;
+}
+
+.skill-icon {
+    width: 55%;
+    height: 55%;
+    object-fit: contain;
+}
+
+.hardskills-container span {
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e2e8f0;
+    text-align: center;
+} */
+
+
+
+
+
+
+.hardskills-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 110px;
+}
+
+.hardskills-img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hardskills-container:hover .hardskills-img {
+  transform: scale(1.1) translateY(-2px);
+  border-color: #7f91b3;
+  background-color: rgba(11, 29, 58, 0.4);
+  box-shadow: 0 10px 20px rgba(127, 145, 179, 0.2);
+}
+
+.skill-icon {
+  width: 50%;
+  height: 50%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.3));
+}
+
+.hardskills-container span {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #a3b3cc;
+  text-align: center;
+  transition: color 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.hardskills-container:hover span {
+  color: #ffffff;
+}

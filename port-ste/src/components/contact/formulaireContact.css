@@ -1,0 +1,57 @@
+/* Style interne du formulaire */
+.form-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #e2e8f0;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.form-group input, 
+.form-group textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 12px;
+    color: white;
+    font-family: sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Changement de couleur quand on clique dans un champ */
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #faec9b; /* Bordure jaune comme l'étoile */
+}
+
+/* Le bouton envoyer */
+.form-submit-btn {
+    background-color: #faec9b;
+    color: #020111;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    margin-top: 10px;
+}
+
+.form-submit-btn:hover {
+    background-color: #fff2a3;
+    transform: translateY(-2px);
+}

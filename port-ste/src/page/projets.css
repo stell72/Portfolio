@@ -1,0 +1,109 @@
+/* .projets-container{
+
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    background-color: yellowgreen;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.projet-content{
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+
+.visual-projet{
+    height: 70vh;
+    width: 70vh;
+    border-radius: 30%;
+}
+
+.txt-projet{
+    height: 70vh;
+    width: 90vh;
+}
+
+
+.arrow-btn {
+    background: none;
+    border: none;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+ */
+
+
+
+ .projets-container {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background: radial-gradient(circle at 20% 80%, #0d1527 0%, #05070f 60%, #010103 100%);
+  overflow: hidden;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.projet-content {
+  width: 85%;
+  height: 70vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+  gap: 40px;
+}
+
+.visual-projet {
+  height: 60vh;
+  width: 60vh;
+  flex-shrink: 0;
+}
+
+.txt-projet {
+  height: 60vh;
+  flex-grow: 1;
+  max-width: 700px;
+}
+
+.arrow-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 2.5rem;
+  color: #a3b3cc;
+  cursor: pointer;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  z-index: 2;
+  user-select: none;
+}
+
+.arrow-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 15px rgba(127, 145, 179, 0.2);
+}

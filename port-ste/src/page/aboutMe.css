@@ -1,0 +1,20 @@
+.about-container {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background: radial-gradient(circle at 80% 20%, #111726 0%, #07090e 60%, #020204 100%);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.about-content {
+  width: 80%;
+  height: 70vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}

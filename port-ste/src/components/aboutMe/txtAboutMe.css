@@ -1,0 +1,43 @@
+.txt-AboutMe-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-family: sans-serif;
+}
+
+.txt-about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  max-width: 600px;
+}
+
+.title-about {
+  width: 100%;
+}
+
+.title-about h2 {
+  margin: 0;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(45deg, #ffffff, #7f91b3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.desc-about {
+  width: 100%;
+}
+
+.desc-about p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #a3b3cc;
+}

@@ -1,0 +1,166 @@
+/* .softskills-container { 
+   background-color: rgba(0, 0, 0, 0.2); 
+    border-radius: 10px; 
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+
+
+
+/* 
+.softskills-section {
+    width: 100%;
+    min-height: 50vh;
+    background: linear-gradient(135deg, #020111 0%, #051329 100%); 
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+
+.softskills-title {
+    color: #faec9b; 
+    font-family: sans-serif;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.softskills-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+
+.softskill-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(250, 236, 155, 0.2); 
+    border-radius: 16px;
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.softskill-box:hover {
+    transform: translateY(-5px);
+    border-color: rgba(250, 236, 155, 0.6);
+    box-shadow: 0 10px 30px rgba(250, 236, 155, 0.1);
+}
+
+.softskill-star-icon {
+    color: #faec9b;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 8px rgba(250, 236, 155, 0.6); 
+}
+
+.softskill-box h3 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 1.3rem;
+    margin: 0 0 12px 0;
+}
+
+.softskill-box p {
+    color: #cbd5e1; 
+    font-family: sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}  */
+
+
+
+.softskills-section {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.softskills-title {
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(45deg, #ffffff, #7f91b3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.softskills-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+}
+
+.softskill-box {
+  background: rgba(11, 29, 58, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 25px;
+  width: 30%;
+  max-width: 350px;
+  text-align: left;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.softskill-box:hover {
+  transform: translateY(-5px);
+  border-color: rgba(127, 145, 179, 0.4);
+  box-shadow: 0 15px 35px rgba(127, 145, 179, 0.1);
+  background: rgba(11, 29, 58, 0.3);
+}
+
+.softskill-star-icon {
+  color: #faec9b;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(250, 236, 155, 0.6);
+  transition: color 0.3s ease;
+}
+
+.softskill-box:hover .softskill-star-icon {
+  color: #ffffff;
+}
+
+.softskill-box h3 {
+  color: #ffffff;
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  margin: 0 0 10px 0;
+  letter-spacing: 0.5px;
+}
+
+.softskill-box p {
+  color: #a3b3cc;
+  font-family: sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}

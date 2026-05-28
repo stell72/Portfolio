@@ -1,0 +1,32 @@
+{
+    "title": 
+        [
+            "Étudiante",
+            "Développeuse web"
+        ],
+
+    "desc":
+        "Hello, moi c'est Stellya ! 👋 Actuellement étudiante en première année à Epitech, je me lance à fond dans le développement web. Ma philosophie ? Apprendre, tester et créer. De nature très curieuse, j'adore relever des défis techniques et découvrir de nouvelles technologies au quotidien. Explore mes projets et découvre mon univers !",
+
+    "softskills": [
+        {
+        "title": "Sérieuse",
+        "desc": "Rigoureuse dans mon code, j'aime mener mes projets à terme avec précision."
+        },
+        {
+        "title": "Travail d'équipe",
+        "desc": "À l'écoute et communicative, j'adore partager et collaborer sur des projets communs."
+        },
+        {
+        "title": "Motivation",
+        "desc": "Curieuse et passionnée par le web, j'apprends constamment de nouvelles technologies."
+        }
+    ],
+    
+    "hardskills": [
+        { "id": 1, "name": "JavaScript", "img": "lien-js.png" },
+        { "id": 2, "name": "React", "img": "lien-react.png" },
+        { "id": 3, "name": "Python", "img": "lien-python.png" },
+        { "id": 4, "name": "HTML", "img": "lien-html.png" }
+    ]
+}

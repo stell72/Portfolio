@@ -1,0 +1,43 @@
+/* .contact-container{
+    height: 100vh;
+    background-color: greenyellow;
+}
+
+.contact-formulaire{
+    background-color: cornsilk;
+} */
+
+
+
+
+
+
+
+.contact-container {
+    height: 100vh;
+    background: linear-gradient(to bottom, #000000, #051329); /* Transition vers le noir profond */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.contact-title {
+    color: #faec9b; /* Le jaune de ton étoile */
+    font-family: sans-serif;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.contact-formulaire {
+    background-color: rgba(255, 255, 255, 0.03); /* Fond translucide moderne */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 500px; /* Évite que le formulaire soit trop large */
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
